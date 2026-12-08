@@ -1,0 +1,6 @@
+{
+  "name": "Kineta Coach — Personal Trainer & Virtual Gym Studio",
+  "description": "Aplikasi mobile-first gratis untuk Gym Coach dan Pelatih Latihan Beban dengan aktivasi akses instan via email, pendampingan 1-on-1, program latihan beban, serta evaluasi foto bagian tubuh AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

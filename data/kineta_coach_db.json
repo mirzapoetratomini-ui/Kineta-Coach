@@ -1,0 +1,604 @@
+{
+  "members": [
+    {
+      "id": "mem_demo_01",
+      "name": "Andika Wijaya (Demo)",
+      "email": "demo@kinetacoach.id",
+      "phone": "0812-0000-2026",
+      "age": 29,
+      "heightCm": 173,
+      "weightKg": 74,
+      "targetWeightKg": 71,
+      "goal": "Body Recomposition",
+      "level": "Menengah",
+      "planId": "elite",
+      "planName": "Elite Transformation",
+      "isDemo": true,
+      "status": "active",
+      "createdAt": "2026-12-08T01:32:47.665Z",
+      "expiresAt": "2027-01-07T01:32:47.665Z",
+      "dailyCalories": 2273,
+      "proteinTargetG": 137,
+      "carbsTargetG": 278,
+      "fatTargetG": 68,
+      "currentStreakDays": 6,
+      "weightHistory": [
+        {
+          "id": "w1",
+          "date": "2026-11-17",
+          "weightKg": 76.2,
+          "note": "Minggu 1"
+        },
+        {
+          "id": "w2",
+          "date": "2026-11-24",
+          "weightKg": 75.4,
+          "note": "Minggu 2"
+        },
+        {
+          "id": "w3",
+          "date": "2026-12-01",
+          "weightKg": 74.6,
+          "note": "Minggu 3"
+        },
+        {
+          "id": "w4",
+          "date": "2026-12-08",
+          "weightKg": 74,
+          "note": "Check-in terbaru"
+        }
+      ],
+      "workoutPlan": [
+        {
+          "dayIndex": 0,
+          "dayLabel": "Senin",
+          "focusTitle": "Upper Push (Dada, Bahu & Trisep)",
+          "estimatedMinutes": 55,
+          "exercises": [
+            {
+              "id": "mon-1",
+              "name": "Barbell Flat Bench Press",
+              "sets": "4 set",
+              "reps": "6–8",
+              "restSeconds": 120,
+              "rpe": "RPE 8",
+              "cue": "Tarik tulang belikat rapat ke bangku, turunkan barbel terkontrol ke garis dada bawah."
+            },
+            {
+              "id": "mon-2",
+              "name": "Incline Dumbbell Press",
+              "sets": "4 set",
+              "reps": "8–12",
+              "restSeconds": 90,
+              "rpe": "RPE 8.5",
+              "cue": "Gunakan sudut bangku 30 derajat, kontrol fase turun 2 detik penuh."
+            },
+            {
+              "id": "mon-3",
+              "name": "Seated Overhead Dumbbell Press",
+              "sets": "3 set",
+              "reps": "8–10",
+              "restSeconds": 90,
+              "rpe": "RPE 8",
+              "cue": "Kunci rongga perut dan glutes agar punggung bawah tetap stabil."
+            },
+            {
+              "id": "mon-4",
+              "name": "Cable Lateral Raise + Rope Triceps Pushdown",
+              "sets": "3 set",
+              "reps": "12–15",
+              "restSeconds": 60,
+              "rpe": "RPE 9",
+              "cue": "Hindari ayunan pinggul, fokus ketegangan murni pada bahu samping dan trisep."
+            }
+          ]
+        },
+        {
+          "dayIndex": 1,
+          "dayLabel": "Selasa",
+          "focusTitle": "Lower Quad Focus (Squat & Kaki Depan)",
+          "estimatedMinutes": 55,
+          "exercises": [
+            {
+              "id": "tue-1",
+              "name": "Barbell Back Squat / Hack Squat",
+              "sets": "4 set",
+              "reps": "6–8",
+              "restSeconds": 150,
+              "rpe": "RPE 8",
+              "cue": "Tarik napas perut (bracing), jaga lutut searah jari kaki hingga paha sejajar lantai."
+            },
+            {
+              "id": "tue-2",
+              "name": "Leg Press 45°",
+              "sets": "3 set",
+              "reps": "10–12",
+              "restSeconds": 90,
+              "rpe": "RPE 8.5",
+              "cue": "Jangan angkat pinggul dari sandaran pada posisi bawah terdalam."
+            },
+            {
+              "id": "tue-3",
+              "name": "Leg Extension & Seated Calf Raise",
+              "sets": "3 set",
+              "reps": "12–15",
+              "restSeconds": 60,
+              "rpe": "RPE 9",
+              "cue": "Tahan kontraksi puncak selama 1 detik di setiap repetisi."
+            }
+          ]
+        },
+        {
+          "dayIndex": 2,
+          "dayLabel": "Rabu",
+          "focusTitle": "Mobilitas Angkatan, Core & Pemulihan Sendi",
+          "estimatedMinutes": 30,
+          "isRestDay": true,
+          "exercises": [
+            {
+              "id": "wed-1",
+              "name": "Thoracic Opener, Hip 90/90 & Banded Shoulder Dislocate",
+              "sets": "3 putaran",
+              "reps": "10 / sisi",
+              "restSeconds": 30,
+              "rpe": "RPE 5",
+              "cue": "Persiapkan ruang gerak bahu dan pinggul untuk sesi tarik dan angkatan berat."
+            },
+            {
+              "id": "wed-2",
+              "name": "Hanging Leg Raise / Cable Crunch",
+              "sets": "3 set",
+              "reps": "12–15",
+              "restSeconds": 45,
+              "rpe": "RPE 8",
+              "cue": "Gulung tulang panggul ke atas tanpa mengayunkan kaki."
+            }
+          ]
+        },
+        {
+          "dayIndex": 3,
+          "dayLabel": "Kamis",
+          "focusTitle": "Upper Pull (Punggung, Lats & Bisep)",
+          "estimatedMinutes": 55,
+          "exercises": [
+            {
+              "id": "thu-1",
+              "name": "Barbell Bent-Over Row / T-Bar Row",
+              "sets": "4 set",
+              "reps": "8–10",
+              "restSeconds": 120,
+              "rpe": "RPE 8",
+              "cue": "Condongkan torso 45 derajat dengan punggung rata, tarik barbel ke perut bawah."
+            },
+            {
+              "id": "thu-2",
+              "name": "Wide-Grip Lat Pulldown / Weighted Pull-Up",
+              "sets": "4 set",
+              "reps": "8–12",
+              "restSeconds": 90,
+              "rpe": "RPE 8.5",
+              "cue": "Turunkan bahu menjauhi telinga terlebih dahulu sebelum menekuk siku."
+            },
+            {
+              "id": "thu-3",
+              "name": "Face Pull (Kesehatan Bahu Belakang) & EZ-Bar Curl",
+              "sets": "3 set",
+              "reps": "12–15",
+              "restSeconds": 60,
+              "rpe": "RPE 8.5",
+              "cue": "Tarik tali ke arah dahi sambil memutar pergelangan tangan keluar."
+            }
+          ]
+        },
+        {
+          "dayIndex": 4,
+          "dayLabel": "Jumat",
+          "focusTitle": "Lower Posterior Chain (Deadlift, RDL & Glutes)",
+          "estimatedMinutes": 55,
+          "exercises": [
+            {
+              "id": "fri-1",
+              "name": "Romanian Deadlift (RDL) / Trap Bar Deadlift",
+              "sets": "4 set",
+              "reps": "6–8",
+              "restSeconds": 150,
+              "rpe": "RPE 8",
+              "cue": "Dorong pinggul lurus ke belakang dengan batang barbel menempel rapat tulang kering."
+            },
+            {
+              "id": "fri-2",
+              "name": "Bulgarian Split Squat dengan Dumbbell",
+              "sets": "3 set",
+              "reps": "10 / kaki",
+              "restSeconds": 90,
+              "rpe": "RPE 8.5",
+              "cue": "Condongkan badan sedikit ke depan agar beban terfokus ke glutes dan quad."
+            },
+            {
+              "id": "fri-3",
+              "name": "Lying / Seated Leg Curl & Standing Calf Raise",
+              "sets": "3 set",
+              "reps": "10–12",
+              "restSeconds": 60,
+              "rpe": "RPE 9",
+              "cue": "Kontrol fase kembali agar pinggul tidak terangkat dari bantalan."
+            }
+          ]
+        },
+        {
+          "dayIndex": 5,
+          "dayLabel": "Sabtu",
+          "focusTitle": "Upper Hypertrophy, Lengan & Core Bracing",
+          "estimatedMinutes": 48,
+          "exercises": [
+            {
+              "id": "sat-1",
+              "name": "Dumbbell Chest Fly / Cable Crossover",
+              "sets": "3 set",
+              "reps": "12–15",
+              "restSeconds": 60,
+              "rpe": "RPE 8.5",
+              "cue": "Rasakan regangan dada bawah pada titik terjauh sebelum merapatkan lengan."
+            },
+            {
+              "id": "sat-2",
+              "name": "Superset Incline Dumbbell Curl & Overhead Triceps Extension",
+              "sets": "3 set",
+              "reps": "10–12",
+              "restSeconds": 60,
+              "rpe": "RPE 9",
+              "cue": "Pertahankan siku terkunci diam di samping tubuh sepanjang repetisi."
+            },
+            {
+              "id": "sat-3",
+              "name": "Heavy Farmer Carry (Grip & Core Stability)",
+              "sets": "3 set",
+              "reps": "30 meter",
+              "restSeconds": 75,
+              "rpe": "RPE 8",
+              "cue": "Pegang dumbbell berat di kedua tangan, bahu ditarik ke belakang, langkah stabil."
+            }
+          ]
+        },
+        {
+          "dayIndex": 6,
+          "dayLabel": "Minggu",
+          "focusTitle": "Rest Day & Evaluasi Check-In Mingguan",
+          "estimatedMinutes": 15,
+          "isRestDay": true,
+          "exercises": [
+            {
+              "id": "sun-1",
+              "name": "Timbang Berat Badan Pagi & Unggah Foto Evaluasi",
+              "sets": "1 cek",
+              "reps": "Pagi sebelum makan",
+              "restSeconds": 0,
+              "rpe": "Evaluasi",
+              "cue": "Catat berat badan dan kirim foto progres untuk penyesuaian minggu depan."
+            }
+          ]
+        }
+      ],
+      "mealPlan": [
+        {
+          "id": "meal-1",
+          "slot": "Sarapan · 07.30",
+          "title": "3 Telur Rebus/Orak-Arik + Roti Gandum & Alpukat",
+          "calories": 546,
+          "proteinG": 33,
+          "carbsG": 70,
+          "fatG": 22,
+          "notes": "Tambahkan kopi hitam atau teh hijau tanpa gula untuk fokus pagi."
+        },
+        {
+          "id": "meal-2",
+          "slot": "Makan Siang · 12.30",
+          "title": "160g Dada Ayam Panggang + Nasi Merah + Tumis Brokoli & Tempe",
+          "calories": 773,
+          "proteinG": 49,
+          "carbsG": 106,
+          "fatG": 18,
+          "notes": "Gunakan maksimal 1 sdt minyak zaitun/kelapa saat memasak."
+        },
+        {
+          "id": "meal-3",
+          "slot": "Pre/Post Workout · 16.30",
+          "title": "Greek Yogurt / Whey Isolate + 1 Pisang Raja",
+          "calories": 318,
+          "proteinG": 22,
+          "carbsG": 47,
+          "fatG": 7,
+          "notes": "Konsumsi 60 menit sebelum atau 30 menit setelah latihan beban."
+        },
+        {
+          "id": "meal-4",
+          "slot": "Makan Malam · 19.30",
+          "title": "180g Ikan Kembung / Kakap Bakar + Kentang Rebus & Lalapan Segar",
+          "calories": 636,
+          "proteinG": 33,
+          "carbsG": 56,
+          "fatG": 22,
+          "notes": "Hindari camilan tinggi gula setelah pukul 21.00 demi kualitas tidur."
+        }
+      ],
+      "completedExercises": {
+        "mon-1": true,
+        "mon-2": true
+      },
+      "photoAnalyses": [],
+      "coachMessages": [
+        {
+          "id": "demo-msg-1",
+          "sender": "coach",
+          "createdAt": "2026-12-08T01:32:47.665Z",
+          "text": "Halo Andika! Berat badan Anda turun stabil 2.2 kg dalam 3 minggu tanpa kehilangan kekuatan bench press. Coba unggah foto latihan atau makanan hari ini di tab Analisis untuk feedback mendetail."
+        }
+      ],
+      "accessCodeHash": "427aeb8cb378ba1edf2e102d033f7176aff8705ff31a03081e3a448442ba83a7872ef4f43c191e5ded8e2e2589e166691cfb21b49cfdee81ba2e0ab456d08b23",
+      "accessCodeSalt": "edd7ca1a5b502b9408b06d08ec670e9e",
+      "activities": [
+        {
+          "id": "act_demo_1",
+          "type": "Latihan Beban",
+          "title": "Lower Body Squat & RDL (Total Tonase 4.820 kg)",
+          "durationMinutes": 58,
+          "distanceKm": 0,
+          "caloriesBurned": 410,
+          "avgHeartRate": 136,
+          "rpe": 8,
+          "totalVolumeKg": 4820,
+          "totalSets": 16,
+          "topExercise": "Barbell Back Squat 90 kg × 6",
+          "kudosCount": 6,
+          "notes": "Kedalaman squat konsisten sejajar paralel dan lutut stabil tanpa nyeri.",
+          "recordedAt": "2026-12-07T03:08:59.352Z",
+          "source": "live"
+        },
+        {
+          "id": "act_demo_2",
+          "type": "Latihan Beban",
+          "title": "Upper Push & Pull Hipertrofi (Total Tonase 3.950 kg)",
+          "durationMinutes": 52,
+          "distanceKm": 0,
+          "caloriesBurned": 355,
+          "avgHeartRate": 131,
+          "rpe": 8,
+          "totalVolumeKg": 3950,
+          "totalSets": 15,
+          "topExercise": "Barbell Bench Press 72.5 kg × 8",
+          "kudosCount": 4,
+          "notes": "Bench press naik +2.5 kg dengan retraksi skapula rapi tanpa nyeri bahu depan.",
+          "recordedAt": "2026-12-06T03:08:59.352Z",
+          "source": "manual"
+        }
+      ],
+      "bodyInterventions": [],
+      "calorieIntakeLogs": [
+        {
+          "id": "cal_demo_1",
+          "title": "Sarapan Telur + Roti Gandum + Kopi Hitam",
+          "calories": 490,
+          "proteinG": 31,
+          "carbsG": 46,
+          "fatG": 19,
+          "loggedAt": "2026-12-08T02:10:46.994Z"
+        },
+        {
+          "id": "cal_demo_2",
+          "title": "Dada Ayam Panggang + Nasi Merah + Tempe",
+          "calories": 640,
+          "proteinG": 48,
+          "carbsG": 68,
+          "fatG": 16,
+          "loggedAt": "2026-12-08T02:10:46.994Z"
+        }
+      ]
+    }
+  ],
+  "payments": [],
+  "emailDispatches": [],
+  "plans": [
+    {
+      "id": "elite",
+      "name": "Elite Transformation",
+      "tagline": "Akses penuh program latihan beban, analisis foto AI & pendampingan Coach — 100% Gratis",
+      "priceIdr": 0,
+      "minPriceIdr": 0,
+      "billingCycle": "Gratis Selamanya",
+      "recommended": true,
+      "features": [
+        "Akses penuh Virtual Strength Coach 100% gratis tanpa biaya langganan",
+        "Evaluasi biomekanik foto multi-sudut untuk bagian tubuh tertentu & bagian lainnya",
+        "Penyesuaian periodisasi mingguan berbasis RPE & tonase beban",
+        "Pendampingan 1-on-1 & rekomendasi video langsung dari Coach Raka Pratama, CSCS"
+      ]
+    }
+  ],
+  "coachProfile": {
+    "name": "Coach Raka Pratama, CSCS",
+    "title": "Head Strength & Resistance Training Coach",
+    "experienceYears": 8,
+    "activeClients": 340,
+    "completionRate": "94%",
+    "location": "Jakarta Selatan & Virtual Strength Coaching",
+    "bio": "Spesialis latihan beban, hipertrofi otot, dan powerbuilding untuk lebih dari 340 klien dari pemula hingga lifter berpengalaman dengan progresi beban terukur, koreksi form multi-sudut, serta nutrisi tinggi protein."
+  },
+  "programs": [
+    {
+      "id": "prog-hypertrophy",
+      "category": "Hipertrofi",
+      "title": "Upper / Lower Powerbuilding & Hipertrofi",
+      "subtitle": "Progresi beban barbel & dumbbell terukur untuk kepadatan otot maksimal",
+      "durationWeeks": 12,
+      "sessionsPerWeek": 4,
+      "level": "Menengah",
+      "highlights": [
+        "Fokus angkatan compound utama (Squat, Bench, RDL, Row) + isolasi simetri",
+        "Kontrol tempo eksentrik 3 detik & progresi beban mingguan berbasis RPE",
+        "Ideal untuk gym komersial maupun home gym dengan rak beban & dumbbell"
+      ],
+      "recommendedPlanId": "elite"
+    },
+    {
+      "id": "prog-fatloss",
+      "category": "Fat Loss",
+      "title": "Strength-First Lean Cut Protocol",
+      "subtitle": "Pertahankan massa otot dan kekuatan angkatan saat fase defisit kalori",
+      "durationWeeks": 8,
+      "sessionsPerWeek": 4,
+      "level": "Pemula",
+      "highlights": [
+        "Latihan beban penuh berintensitas terukur agar otot tidak menyusut",
+        "Defisit kalori presisi dengan asupan protein tinggi (1.8–2.2 g/kg)",
+        "Audit foto angkatan & komposisi tubuh mingguan"
+      ],
+      "recommendedPlanId": "elite"
+    },
+    {
+      "id": "prog-nutrition",
+      "category": "Nutrisi",
+      "title": "High-Protein Lifter Macro Blueprint",
+      "subtitle": "Strategi nutrisi pendukung pemulihan otot & tenaga di ruang beban",
+      "durationWeeks": 8,
+      "sessionsPerWeek": 7,
+      "level": "Pemula",
+      "highlights": [
+        "Menu tinggi protein berbahan lokal untuk pemulihan mikro-robekan otot",
+        "Pengaturan karbohidrat pre-workout agar energi angkatan tetap puncak",
+        "Analisis kalori & makro instan cukup dari foto piring"
+      ],
+      "recommendedPlanId": "elite"
+    },
+    {
+      "id": "prog-mobility",
+      "category": "Mobilitas",
+      "title": "Lifter Joint Prep & Biomechanical Fix",
+      "subtitle": "Buka mobilitas bahu, pinggul & pergelangan demi angkatan bebas nyeri",
+      "durationWeeks": 6,
+      "sessionsPerWeek": 3,
+      "level": "Pemula",
+      "highlights": [
+        "Koreksi posisi bahu saat bench press dan overhead press",
+        "Aktivasi core bracing 360° & stabilitas lutut saat deep squat",
+        "Mengurangi ketegangan punggung bawah ketika deadlift dan barbell row"
+      ],
+      "recommendedPlanId": "elite"
+    }
+  ],
+  "adminCredential": {
+    "hash": "00cc7b3087030102a7173189b46c7ab60299d3b863d966ce95d2e8418c04b7169e98440eb97fd079fcaad4f9d761056fd3eeb4e57dd8ffb11647919533f80bd8",
+    "salt": "55059f45633c64cc180542fe293c87d2",
+    "claimedAt": "2026-12-08T01:55:30.744Z"
+  },
+  "videoRecommendations": [
+    {
+      "id": "vid-shoulder-mob",
+      "title": "Retraksi Skapula & Teknik Bench Press Aman Bahu",
+      "category": "Hipertrofi",
+      "targetBodyPart": "Bahu",
+      "level": "Pemula",
+      "durationMinutes": 12,
+      "estimatedCalories": 85,
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "coachCue": "Kunci bahu ke bawah dan belakang menempel bangku, bentuk sudut siku 45 derajat dari torso sebelum menurunkan barbel.",
+      "featured": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "vid-knee-squat",
+      "title": "Barbell Back Squat & Tracking Lutut Bebas Nyeri",
+      "category": "Hipertrofi",
+      "targetBodyPart": "Lutut",
+      "level": "Menengah",
+      "durationMinutes": 16,
+      "estimatedCalories": 145,
+      "videoUrl": "https://www.youtube.com/watch?v=ultWZbUMPL8",
+      "coachCue": "Bracing perut 360 derajat sebelum turun, arahkan lutut sejajar jari kaki dan jaga jalur barbel lurus di tengah telapak kaki.",
+      "featured": true,
+      "createdAt": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "id": "vid-lower-back",
+      "title": "Romanian Deadlift (RDL) & Penguatan Punggung Bawah",
+      "category": "Rehabilitasi Sendi",
+      "targetBodyPart": "Punggung Bawah",
+      "level": "Menengah",
+      "durationMinutes": 15,
+      "estimatedCalories": 130,
+      "videoUrl": "https://www.youtube.com/watch?v=2_e4I-brfqs",
+      "coachCue": "Dorong pinggul lurus ke belakang sambil menjaga punggung netral dan barbel tetap menempel paha hingga terasa regangan hamstring.",
+      "featured": true,
+      "createdAt": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id": "vid-upper-pull",
+      "title": "Progresi Pull-Up, Lat Pulldown & Barbell Row untuk Punggung Lebar",
+      "category": "Hipertrofi",
+      "targetBodyPart": "Seluruh Tubuh",
+      "level": "Menengah",
+      "durationMinutes": 18,
+      "estimatedCalories": 155,
+      "videoUrl": "https://www.youtube.com/watch?v=FWJR5Ve8bnQ",
+      "coachCue": "Tarik siku ke arah kantong celana belakang dan tahan puncak kontraksi otot lats selama 1 detik penuh.",
+      "featured": false,
+      "createdAt": "2026-12-04T08:00:00.000Z"
+    }
+  ],
+  "joomlaModules": [
+    {
+      "id": "mod_kineta_hero",
+      "position": "top-a · Hero & Profil Pelatih",
+      "title": "Profil Coach Raka & CTA Elite Transformation",
+      "description": "Menampilkan kredensial CSCS, metrik keberhasilan klien, dan tombol pendaftaran gratis instan.",
+      "enabled": true
+    },
+    {
+      "id": "mod_kineta_tdee",
+      "position": "sidebar-a · Kalkulator TDEE & BMI",
+      "title": "Kalkulator BMI, BMR & Zona Detak Jantung",
+      "description": "Modul kalkulator interaktif bergaya ekstensi Joomla untuk menghitung kebutuhan kalori harian pengunjung.",
+      "enabled": true
+    },
+    {
+      "id": "mod_kineta_programs",
+      "position": "main-top · Katalog Kurikulum",
+      "title": "Katalog Program Latihan Modular",
+      "description": "Grid program terfilter (Hipertrofi, Fat Loss, Nutrisi, Mobilitas) dengan detail kurikulum mingguan.",
+      "enabled": true
+    },
+    {
+      "id": "mod_kineta_video_hub",
+      "position": "main-bottom · Pustaka Video Admin",
+      "title": "Rekomendasi Video Latihan & Intervensi Sendi",
+      "description": "Menyalurkan daftar video latihan pilihan Admin langsung ke halaman publik dan dashboard member.",
+      "enabled": true
+    },
+    {
+      "id": "mod_kineta_strava_club",
+      "position": "bottom-a · Komunitas & Leaderboard",
+      "title": "Klub Pelacakan Kalori & Tantangan Mingguan",
+      "description": "Widget peringkat kalori terbakar dan durasi latihan mingguan bergaya komunitas Strava.",
+      "enabled": true
+    }
+  ],
+  "trainers": [
+    {
+      "id": "trn_demo_01",
+      "name": "Coach Bagas Pratama (Pelatih Demo)",
+      "email": "pelatih.demo@kinetacoach.id",
+      "phone": "0812-8800-2026",
+      "specialty": "Hipertrofi & Koreksi Form Latihan Beban",
+      "certification": "CSCS · Spesialis Latihan Beban",
+      "bio": "Pelatih khusus pendampingan latihan beban, audit foto intervensi bagian tubuh, dan progresi tonase mingguan member.",
+      "status": "active",
+      "accessScope": "assigned",
+      "assignedMemberIds": [
+        "mem_demo_01"
+      ],
+      "isDemo": true,
+      "createdAt": "2026-12-08T03:08:59.353Z",
+      "passwordHash": "",
+      "passwordSalt": ""
+    }
+  ]
+}
